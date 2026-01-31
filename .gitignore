@@ -1,0 +1,12 @@
+# Build output
+rel/
+*.crx
+*.pem
+
+# Temporary files
+*.tmp
+*~
+*.bak
+
+# Logs
+*.log
