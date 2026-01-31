@@ -7,6 +7,7 @@ This guide explains how to build and run the Tampermonkey extension from source.
 Simply run the build script:
 
 ```bash
+chmod +x build.sh  # Make the script executable (only needed once)
 ./build.sh
 ```
 
